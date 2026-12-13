@@ -117,21 +117,3 @@ The server accepts a socket and creates a separate thread for each client connec
 
 The server submits each client to a fixed pool of 10 executor threads. This limits the number of simultaneous worker threads and is generally more resource-efficient than creating one thread per client.
 
-## Push to GitHub
-
-If this repository is not on GitHub yet:
-
-```powershell
-git init
-git add .
-git commit -m "Initial commit"
-git branch -M main
-git remote add origin https://github.com/<YOUR_USERNAME>/<YOUR_REPOSITORY>.git
-git push -u origin main
-```
-
-Replace `<YOUR_USERNAME>` and `<YOUR_REPOSITORY>` with your GitHub details.
-
-## License
-
-This project is available for educational use.
